@@ -1,6 +1,28 @@
 # Oil Drilling Dashboard
 
-**Author: Prashant Devani**
+# Author: Prashant Devani
+
+## Demo
+
+You can view a demo of the Oil Drilling Dashboard here:
+
+[Demo Video](https://drive.google.com/file/d/1loHFnbLX8gdQj5AjwMfXKKJEQ4Yastun/view?usp=sharing)
+
+## Live Application
+
+Access the live version of the dashboard:
+
+[Oil Drilling Dashboard](https://oil-drilling-dashboard-alpha.labstack.site/)
+## Demo
+You can view a demo of the Oil Drilling Dashboard here:
+
+[Demo Video](https://drive.google.com/file/d/1loHFnbLX8gdQj5AjwMfXKKJEQ4Yastun/view?usp=sharing)
+
+## Live Application
+
+Access the live version of the dashboard:
+
+[Oil Drilling Dashboard](https://oil-drilling-dashboard-alpha.labstack.site/)
 
 ## Problem Statement
 
