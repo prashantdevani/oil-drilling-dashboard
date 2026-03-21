@@ -10,7 +10,10 @@
 /coverage
 
 # production
-/build
+build
+dist
+*/build
+*/dist
 
 # misc
 .DS_Store
